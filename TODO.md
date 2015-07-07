@@ -1,16 +1,22 @@
 # Graphics
 
 * [X] Draw background from table
-  * [ ] Draw background by specifying a background-tile
-* [ ] Draw character
+  * [X] Draw background by specifying a background-tile
+* [X] Draw character
+  * [ ] Animated and orientation specific
+* [ ] Animate stuff
 # Game mechanics
 
 * Character
-  * [ ] Move character
+  * [X] Move character
 * Stuffs
   * [ ] Signs
   * [ ] Doors
   * [ ] Edges
+* Inventories
+  * [ ] Item lists
+  * [ ] Inventories
+    * [ ] Amount of things
 
 #Pokémon battles
 
