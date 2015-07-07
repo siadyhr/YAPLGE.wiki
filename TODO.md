@@ -12,7 +12,7 @@
 * Stuffs
   * [ ] Signs
   * [ ] Doors
-  * [ ] Edges
+  * [X] Edges
 * Inventories
   * [ ] Item lists
   * [ ] Inventories
