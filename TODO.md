@@ -3,8 +3,8 @@
 * [X] Draw background from table
   * [X] Draw background by specifying a background-tile
 * [X] Draw character
-  * [ ] Animated and orientation specific
-* [ ] Animate stuff
+  * [ ] Animated and orientation specific (not YAPLGE but game-wise probably)
+* [X] Animate stuff
 # Game mechanics
 
 * Character
